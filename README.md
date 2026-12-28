@@ -2,25 +2,23 @@
 
 # ☕ ChaiDocs AI — Intelligent Documentation Assistant
 
-\<p align="center">
-&#x20; \<strong>Ask questions. Understand documentation. Learn faster.\</strong>
-\</p>
+**Ask questions. Understand documentation. Learn faster.**
 
-\<p align="center">   An AI-powered RAG chatbot that helps users explore and understand ChaiCode documentation through natural language conversations. \</p>
+An AI-powered RAG chatbot that helps users explore and understand ChaiCode documentation through natural language conversations.
 
-\<p align="center">   \<a href="[https://github.com/Karnav1405/RAG-WebAssistant/stargazers](https://github.com/Karnav1405/RAG-WebAssistant/stargazers)">     \<img src="[https://img.shields.io/github/stars/Karnav1405/RAG-WebAssistant?style=social](https://img.shields.io/github/stars/Karnav1405/RAG-WebAssistant?style=social)" alt="GitHub stars">   \</a>   \<a href="[https://github.com/Karnav1405/RAG-WebAssistant/network/members](https://github.com/Karnav1405/RAG-WebAssistant/network/members)">     \<img src="[https://img.shields.io/github/forks/Karnav1405/RAG-WebAssistant?style=social](https://img.shields.io/github/forks/Karnav1405/RAG-WebAssistant?style=social)" alt="GitHub forks">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue](https://img.shields.io/badge/Python-3.10%2B-blue)" alt="Python">   \<img src="[https://img.shields.io/badge/AI-RAG-orange](https://img.shields.io/badge/AI-RAG-orange)" alt="RAG">   \<img src="[https://img.shields.io/badge/Status-Working-success](https://img.shields.io/badge/Status-Working-success)" alt="Project status"> \</p>
+[![GitHub Stars](https://img.shields.io/github/stars/Karnav1405/RAG-WebAssistant?style=social)](https://github.com/Karnav1405/RAG-WebAssistant/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Karnav1405/RAG-WebAssistant?style=social)](https://github.com/Karnav1405/RAG-WebAssistant/network/members)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![AI](https://img.shields.io/badge/AI-RAG-orange)
+![Status](https://img.shields.io/badge/Status-Working-success)
 
 ---
 
 ## 📸 Project Preview
 
-\<p align="center">
-&#x20; \<img src="Screenshort/Screenshot 2026-12-28 234436.png" width="850" alt="ChaiDocs AI Chrome Extension showing a Docker question and answer">
-\</p>
+![ChaiDocs AI Chrome Extension showing a Docker question and answer](Screenshort/Screenshot%202026-12-28%20234436.png)
 
-\<p align="center">
-&#x20; \<em>Chat with ChaiDocs directly from the documentation website.\</em>
-\</p>
+*Chat with ChaiDocs directly from the documentation website.*
 
 ---
 
@@ -49,68 +47,68 @@
 ## 🏗️ Architecture
 
 ```text
-                 INDEXING PIPELINE
+              INDEXING PIPELINE
 
-             ChaiDocs Website
-                    |
-                    v
-               Sitemap Loader
-                    |
-                    v
+              ChaiDocs Website
+                     |
+                     v
+                Sitemap Loader
+                     |
+                     v
              Document Processing
-                    |
-                    v
-               Text Chunking
-                    |
-                    v
+                     |
+                     v
+                Text Chunking
+                     |
+                     v
              OpenAI Embeddings
-                    |
-                    v
-                  Qdrant
-                    ^
-                    |
-                    |
-                 QUERY PIPELINE
+                     |
+                     v
+                   Qdrant
+                     ^
+                     |
+                     |
+              QUERY PIPELINE
 
-                User Question
-                    |
-                    v
+               User Question
+                     |
+                     v
               Chrome Extension
-                    |
-                    v
-                  FastAPI
-                    |
-                    v
+                     |
+                     v
+                   FastAPI
+                     |
+                     v
               Similarity Search
-                    |
-                    v
-             Retrieved Context
-                    |
-                    v
-                OpenAI GPT-4.1
-                    |
-                    v
+                     |
+                     v
+              Retrieved Context
+                     |
+                     v
+               OpenAI GPT-4.1
+                     |
+                     v
                 AI Response
-                    |
-                    v
+                     |
+                     v
               Chrome Extension
 ```
 
 ## 🛠️ Tech Stack
 
-| Technology             | Purpose                           |
-| ---------------------- | --------------------------------- |
-| Python                 | Core development                  |
-| LangChain              | Document processing and retrieval |
-| OpenAI                 | Embeddings and LLM                |
-| GPT-4.1                | Answer generation                 |
-| text-embedding-3-large | Vector embeddings                 |
-| Qdrant                 | Vector database                   |
-| FastAPI                | Backend API                       |
-| Streamlit              | Chatbot prototype                 |
-| JavaScript             | Chrome extension                  |
-| HTML & CSS             | Extension interface               |
-| Docker                 | Running Qdrant                    |
+| Technology | Purpose |
+|---|---|
+| Python | Core development |
+| LangChain | Document processing and retrieval |
+| OpenAI | Embeddings and LLM |
+| GPT-4.1 | Answer generation |
+| text-embedding-3-large | Vector embeddings |
+| Qdrant | Vector database |
+| FastAPI | Backend API |
+| Streamlit | Chatbot prototype |
+| JavaScript | Chrome extension |
+| HTML & CSS | Extension interface |
+| Docker | Running Qdrant |
 
 ## 📂 Project Structure
 
@@ -200,7 +198,7 @@ uvicorn api:app --reload --host 127.0.0.1 --port 8000
 
 API documentation:
 
-[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+http://127.0.0.1:8000/docs
 
 ### 8. Load the Chrome Extension
 
@@ -216,6 +214,7 @@ The chatbot will appear as a floating robot assistant.
 
 - [ChaiCode — Official Website](https://chaicode.com/)
 - [ChaiDocs — Official Documentation](https://docs.chaicode.com/)
+- [GitHub Repository](https://github.com/Karnav1405/RAG-WebAssistant)
 
 ## 🎯 Project Objective
 
@@ -237,5 +236,5 @@ If you find this project interesting, consider giving the repository a ⭐!
 
 ---
 
-\<p align="center">   Built with ☕ and ❤️ \</p>
+*Built with ☕ and ❤️*
 
