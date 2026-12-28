@@ -1,0 +1,25 @@
+
+{
+  "manifest_version": 3,
+  "name": "ChaiDocs AI Assistant",
+  "version": "1.0.0",
+  "description": "AI-powered assistant for ChaiCode documentation.",
+  "permissions": [],
+  "host_permissions": [
+    "https://docs.chaicode.com/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://docs.chaicode.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["robot.png", "style.css"],
+      "matches": ["https://docs.chaicode.com/*"]
+    }
+  ]
+}
