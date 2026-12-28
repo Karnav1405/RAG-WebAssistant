@@ -1,36 +1,26 @@
+
+
 # ☕ ChaiDocs AI — Intelligent Documentation Assistant
 
-<p align="center">
-  <strong>Ask questions. Understand documentation. Learn faster.</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Ask questions. Understand documentation. Learn faster.\</strong>
+\</p>
 
-<p align="center">
-  An AI-powered RAG chatbot that helps users explore and understand ChaiCode documentation through natural language conversations.
-</p>
+\<p align="center">   An AI-powered RAG chatbot that helps users explore and understand ChaiCode documentation through natural language conversations. \</p>
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME/ChaiDocs-AI">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME/ChaiDocs-AI?style=social" alt="GitHub stars">
-  </a>
-  <a href="https://github.com/YOUR_USERNAME/ChaiDocs-AI">
-    <img src="https://img.shields.io/github/forks/YOUR_USERNAME/ChaiDocs-AI?style=social" alt="GitHub forks">
-  </a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
-  <img src="https://img.shields.io/badge/AI-RAG-orange" alt="RAG">
-  <img src="https://img.shields.io/badge/Status-Working-success" alt="Project status">
-</p>
+\<p align="center">   \<a href="[https://github.com/Karnav1405/RAG-WebAssistant/stargazers](https://github.com/Karnav1405/RAG-WebAssistant/stargazers)">     \<img src="[https://img.shields.io/github/stars/Karnav1405/RAG-WebAssistant?style=social](https://img.shields.io/github/stars/Karnav1405/RAG-WebAssistant?style=social)" alt="GitHub stars">   \</a>   \<a href="[https://github.com/Karnav1405/RAG-WebAssistant/network/members](https://github.com/Karnav1405/RAG-WebAssistant/network/members)">     \<img src="[https://img.shields.io/github/forks/Karnav1405/RAG-WebAssistant?style=social](https://img.shields.io/github/forks/Karnav1405/RAG-WebAssistant?style=social)" alt="GitHub forks">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue](https://img.shields.io/badge/Python-3.10%2B-blue)" alt="Python">   \<img src="[https://img.shields.io/badge/AI-RAG-orange](https://img.shields.io/badge/AI-RAG-orange)" alt="RAG">   \<img src="[https://img.shields.io/badge/Status-Working-success](https://img.shields.io/badge/Status-Working-success)" alt="Project status"> \</p>
 
 ---
 
 ## 📸 Project Preview
 
-<p align="center">
-  <img src="screenshots/extension-chat.png" width="850" alt="ChaiDocs AI Chrome Extension showing a Docker question and answer">
-</p>
+\<p align="center">
+&#x20; \<img src="Screenshort/Screenshot 2026-12-28 234436.png" width="850" alt="ChaiDocs AI Chrome Extension showing a Docker question and answer">
+\</p>
 
-<p align="center">
-  <em>Chat with ChaiDocs directly from the documentation website.</em>
-</p>
+\<p align="center">
+&#x20; \<em>Chat with ChaiDocs directly from the documentation website.\</em>
+\</p>
 
 ---
 
@@ -76,7 +66,7 @@
              OpenAI Embeddings
                     |
                     v
-                 Qdrant
+                  Qdrant
                     ^
                     |
                     |
@@ -88,7 +78,7 @@
               Chrome Extension
                     |
                     v
-                 FastAPI
+                  FastAPI
                     |
                     v
               Similarity Search
@@ -108,19 +98,19 @@
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Core development |
-| LangChain | Document processing and retrieval |
-| OpenAI | Embeddings and LLM |
-| GPT-4.1 | Answer generation |
-| text-embedding-3-large | Vector embeddings |
-| Qdrant | Vector database |
-| FastAPI | Backend API |
-| Streamlit | Chatbot prototype |
-| JavaScript | Chrome extension |
-| HTML & CSS | Extension interface |
-| Docker | Running Qdrant |
+| Technology             | Purpose                           |
+| ---------------------- | --------------------------------- |
+| Python                 | Core development                  |
+| LangChain              | Document processing and retrieval |
+| OpenAI                 | Embeddings and LLM                |
+| GPT-4.1                | Answer generation                 |
+| text-embedding-3-large | Vector embeddings                 |
+| Qdrant                 | Vector database                   |
+| FastAPI                | Backend API                       |
+| Streamlit              | Chatbot prototype                 |
+| JavaScript             | Chrome extension                  |
+| HTML & CSS             | Extension interface               |
+| Docker                 | Running Qdrant                    |
 
 ## 📂 Project Structure
 
@@ -130,8 +120,8 @@ Web_ChatBot-RAG/
 ├── assets/
 │   └── chaidocs_robot.png
 │
-├── screenshots/
-│   └── extension-chat.png
+├── Screenshort/
+│   └── Screenshot 2026-12-28 234436.png
 │
 ├── chrome-extension/
 │   ├── manifest.json
@@ -145,7 +135,6 @@ Web_ChatBot-RAG/
 ├── indexing.py
 ├── docker-compose.yml
 ├── requirements.txt
-├── .env.example
 ├── .gitignore
 └── README.md
 ```
@@ -155,8 +144,8 @@ Web_ChatBot-RAG/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ChaiDocs-AI.git
-cd ChaiDocs-AI
+git clone https://github.com/Karnav1405/RAG-WebAssistant.git
+cd RAG-WebAssistant
 ```
 
 ### 2. Create a virtual environment
@@ -248,6 +237,5 @@ If you find this project interesting, consider giving the repository a ⭐!
 
 ---
 
-<p align="center">
-  Built with ☕ and ❤️
-</p>
+\<p align="center">   Built with ☕ and ❤️ \</p>
+
